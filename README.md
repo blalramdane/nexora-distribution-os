@@ -21,7 +21,15 @@ NEXORA Distribution OS is a vertical SaaS operating system for field distributio
 
 ## Current status
 
-Planning and domain design are complete through UX architecture. Production implementation has **not** started yet.
+The first vertical slice is built: the API, the ledger and the field PWA.
+
+- Laravel 13 API (PHP 8.3, Sanctum) with 17 domain controllers: auth, catalog, customers, suppliers, purchases, sales, returns, payments, inventory, locations, trips, trip loading, trip settlement, field, sync and dashboard
+- 9 migrations covering identity, catalog, parties, locations, transactions, sync and projections, plus reference-data and Egypt-geography seeders
+- Feature tests over the money paths: transaction posting, offline sync idempotency, tenant isolation, party-balance projections, purchase costing and trip route planning
+- Next.js 16 and TypeScript PWA with a Dexie/IndexedDB sync queue, plus Playwright tests for offline sync and installability
+- CI workflows for backend and frontend
+
+Still ahead: PDF invoices, maps, the reports layer and the remaining MVP screens.
 
 ### Source of Truth
 
