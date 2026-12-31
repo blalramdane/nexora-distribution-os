@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Do not open a public issue for a security problem. Use GitHub's private reporting on this repository: **Security** tab, then **Report a vulnerability**. That opens a private advisory visible only to the maintainers.
+Do not open a public issue for a security problem. If GitHub private vulnerability reporting is enabled for this repository, use **Security → Report a vulnerability**. If that option is unavailable, contact the repository owner through an established private channel.
 
 Include what you did, what happened, what you expected, and the version or commit you were on. A proof of concept helps and is welcome.
 
@@ -20,9 +20,10 @@ Out of scope: findings that need physical access to a device, social engineering
 
 ## Handling of secrets and customer data
 
-- No customer data, real catalogue prices, licence keys or signing material is committed to any repository in this organization.
-- Credentials live in a secret store, never in the repository. Configuration is committed as an example file with placeholders.
+- Repositories must not commit customer data, real catalogue prices, supplier costs, licence keys, signing material, or credentials.
+- Credentials belong in an approved secret store, never in the repository. Configuration is committed as an example file with placeholders.
 - If a credential is exposed, rotate it first and remove it from the repository second. Removing it from the working tree does not remove it from history.
+- A policy statement is a rule for handling data; it is not a claim that every existing repository has already been audited or remediated.
 
 ## Supported versions
 
